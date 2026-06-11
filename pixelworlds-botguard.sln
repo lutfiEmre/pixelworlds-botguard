@@ -1,0 +1,10 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PixelWorlds.BotGuard", "src\PixelWorlds.BotGuard\PixelWorlds.BotGuard.csproj", "{0D8486AE-A60F-499A-BC31-A62326D2ED95}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PixelWorlds.BotGuard.Api", "examples\PixelWorlds.BotGuard.Api\PixelWorlds.BotGuard.Api.csproj", "{D0C6B989-55B5-4520-AF42-8E6E4AC4C7D0}"
+EndProject
+Global
+EndGlobal

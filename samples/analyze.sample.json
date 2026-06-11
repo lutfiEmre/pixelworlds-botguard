@@ -1,0 +1,17 @@
+{
+  "playerId": "player_123",
+  "events": [
+    { "playerId": "player_123", "sessionId": "s1", "worldId": "MINE1", "action": "Mine", "unixMs": 1781180000000, "x": 10, "y": 5 },
+    { "playerId": "player_123", "sessionId": "s1", "worldId": "MINE1", "action": "Move", "unixMs": 1781180000500, "x": 11, "y": 5 },
+    { "playerId": "player_123", "sessionId": "s1", "worldId": "MINE1", "action": "Mine", "unixMs": 1781180001000, "x": 11, "y": 5 },
+    { "playerId": "player_123", "sessionId": "s1", "worldId": "MINE1", "action": "Move", "unixMs": 1781180001500, "x": 12, "y": 5 },
+    { "playerId": "player_123", "sessionId": "s1", "worldId": "MINE1", "action": "Mine", "unixMs": 1781180002000, "x": 12, "y": 5 },
+    { "playerId": "player_123", "sessionId": "s1", "worldId": "MINE1", "action": "FishHook", "unixMs": 1781180003000, "meta": { "reactionMs": "145" } }
+  ],
+  "transfers": [
+    { "fromPlayerId": "fresh_1", "toPlayerId": "player_123", "itemId": "WorldLock", "quantity": 100, "unixMs": 1781180005000, "estimatedValue": 10000, "fromAccountAgeHours": 12, "fromPreviousSuspicionScore": 72 }
+  ],
+  "reports": [
+    { "reporterPlayerId": "trusted_mod_helper", "reportedPlayerId": "player_123", "unixMs": 1781180006000, "reason": "repeated mining movement", "reporterTrustScore": 1.5 }
+  ]
+}
